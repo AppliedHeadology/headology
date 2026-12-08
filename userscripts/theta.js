@@ -7,6 +7,8 @@
 // @match        https://app.theta.dk/*
 // @run-at       document-start
 // @grant        none
+// @updateURL    https://github.com/AppliedHeadology/headology/raw/refs/heads/trunk/userscripts/theta.js
+// @downloadURL  https://github.com/AppliedHeadology/headology/raw/refs/heads/trunk/userscripts/theta.js
 // ==/UserScript==
 
 (function () {
