@@ -14,9 +14,8 @@
 (function () {
   'use strict';
 
-  // Set to true to also lift the header's own 1400px content cap, so the top
-  // bar stretches edge-to-edge like the feed row below it. (Default: on, off —
-  // the header keeps its centred 1400px layout.)
+  // Set to false to keep the header's own 1400px content cap (centred top bar)
+  // while the feed row below still stretches edge-to-edge. (Default: on.)
   const WIDEN_HEADER = true;
 
   // Layout of the /feed page (from the served markup):
